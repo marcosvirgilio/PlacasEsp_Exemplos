@@ -4,8 +4,8 @@
 #include <Adafruit_MPU6050.h>
 #include <Adafruit_Sensor.h>
 
-const char* ssid = "SCNET_1511D";
-const char* password = "V@len1511";
+const char* ssid = "";
+const char* password = "";
 
 WebServer server(80);
 Adafruit_MPU6050 mpu;
