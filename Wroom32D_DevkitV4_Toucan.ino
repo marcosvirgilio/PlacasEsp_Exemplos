@@ -23,8 +23,8 @@ int voltas = 0;
 int idDispositivo = 1;
 
 //REDE WIFI
-const char *AP_SSID = "IFSC";
-const char *AP_PWD = "campuschapeco";
+const char *AP_SSID = "";
+const char *AP_PWD = "";
 
 //Instanciando objeto wifi
 WiFiMulti wifiMulti;
