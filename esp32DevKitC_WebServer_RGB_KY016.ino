@@ -1,8 +1,8 @@
 #include <WiFi.h>
 #include <WebServer.h>
 
-const char* ssid = "SCNET_1511D";
-const char* password = "V@len1511";
+const char* ssid = "";
+const char* password = "";
 
 
 const int PIN_R = 25;
