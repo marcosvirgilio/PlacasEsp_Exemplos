@@ -2,8 +2,8 @@
 #include <WebServer.h>
 
 // Novos dados da rede Wi-Fi
-const char* ssid = "mvc";
-const char* password = "valentina";
+const char* ssid = "";
+const char* password = "";
 
 // Pino do LED Onboard no ESP32-C3 Super Mini
 const int LED_PIN = 8;
