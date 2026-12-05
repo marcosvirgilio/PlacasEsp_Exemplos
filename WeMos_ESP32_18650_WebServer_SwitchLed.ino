@@ -1,8 +1,8 @@
 #include <WiFi.h>
 
 // Credenciais da rede
-const char* ssid     = "IFSC";
-const char* password = "campuschapeco";
+const char* ssid     = "";
+const char* password = "";
 
 // Porta padrão para o Servidor Web
 WiFiServer server(80);
